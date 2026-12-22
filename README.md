@@ -1,5 +1,3 @@
-# pralinky-navody
-fotky a popisy
 <!DOCTYPE html>
 <html lang="cs">
 <head>
